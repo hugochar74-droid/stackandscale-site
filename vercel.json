@@ -33,22 +33,22 @@
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-aide-t-il-vraiment-trouver-clients/",
-      "destination": "/article/un-incubateur-aide-t-il-vraiment-a-trouver-des-clients",
-      "permanent": true
-    },
-    {
       "source": "/articles/incubateur-aide-t-il-vraiment-trouver-clients",
       "destination": "/article/un-incubateur-aide-t-il-vraiment-a-trouver-des-clients",
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-choisir-quand-fondateur-technique",
-      "destination": "/article/quel-incubateur-choisir-quand-on-est-fondateur-technique",
+      "source": "/articles/incubateur-aide-t-il-vraiment-trouver-clients/",
+      "destination": "/article/un-incubateur-aide-t-il-vraiment-a-trouver-des-clients",
       "permanent": true
     },
     {
       "source": "/articles/incubateur-choisir-quand-fondateur-technique/",
+      "destination": "/article/quel-incubateur-choisir-quand-on-est-fondateur-technique",
+      "permanent": true
+    },
+    {
+      "source": "/articles/incubateur-choisir-quand-fondateur-technique",
       "destination": "/article/quel-incubateur-choisir-quand-on-est-fondateur-technique",
       "permanent": true
     },
@@ -73,22 +73,22 @@
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-remunere-pourcentage-chiffre-affaires-ca-marche/",
-      "destination": "/article/incubateur-remunere-au-pourcentage-du-chiffre-d-affaires-comment-ca-marche",
-      "permanent": true
-    },
-    {
       "source": "/articles/incubateur-remunere-pourcentage-chiffre-affaires-ca-marche",
       "destination": "/article/incubateur-remunere-au-pourcentage-du-chiffre-d-affaires-comment-ca-marche",
       "permanent": true
     },
     {
-      "source": "/categories/incubateurs/",
-      "destination": "/categorie/incubateurs",
+      "source": "/articles/incubateur-remunere-pourcentage-chiffre-affaires-ca-marche/",
+      "destination": "/article/incubateur-remunere-au-pourcentage-du-chiffre-d-affaires-comment-ca-marche",
       "permanent": true
     },
     {
       "source": "/categories/incubateurs",
+      "destination": "/categorie/incubateurs",
+      "permanent": true
+    },
+    {
+      "source": "/categories/incubateurs/",
       "destination": "/categorie/incubateurs",
       "permanent": true
     },
@@ -113,22 +113,22 @@
       "permanent": true
     },
     {
-      "source": "/categories/outils/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/categories/outils",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/categories/automatisation",
+      "source": "/categories/outils/",
       "destination": "/",
       "permanent": true
     },
     {
       "source": "/categories/automatisation/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/categories/automatisation",
       "destination": "/",
       "permanent": true
     },
@@ -153,22 +153,22 @@
       "permanent": true
     },
     {
-      "source": "/auteurs/heloise-monet",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/auteurs/heloise-monet/",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/auteurs/julia-bosio",
+      "source": "/auteurs/heloise-monet",
       "destination": "/",
       "permanent": true
     },
     {
       "source": "/auteurs/julia-bosio/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/auteurs/julia-bosio",
       "destination": "/",
       "permanent": true
     },
@@ -183,12 +183,12 @@
       "permanent": true
     },
     {
-      "source": "/auteurs/remi-riggaz/",
+      "source": "/auteurs/remi-riggaz",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/auteurs/remi-riggaz",
+      "source": "/auteurs/remi-riggaz/",
       "destination": "/",
       "permanent": true
     },
@@ -203,17 +203,12 @@
       "permanent": true
     },
     {
-      "source": "/auteurs/theo-lulin/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/auteurs/theo-lulin",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/auteurs/yan-thesee",
+      "source": "/auteurs/theo-lulin/",
       "destination": "/",
       "permanent": true
     },
@@ -223,12 +218,17 @@
       "permanent": true
     },
     {
-      "source": "/auteurs/yanis-bouram/",
+      "source": "/auteurs/yan-thesee",
       "destination": "/",
       "permanent": true
     },
     {
       "source": "/auteurs/yanis-bouram",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/auteurs/yanis-bouram/",
       "destination": "/",
       "permanent": true
     },
