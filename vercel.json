@@ -23,18 +23,13 @@
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-accelerateur-startup-studio-difference/",
-      "destination": "/article/incubateur-accelerateur-startup-studio-quelle-difference",
-      "permanent": true
-    },
-    {
       "source": "/articles/incubateur-accelerateur-startup-studio-difference",
       "destination": "/article/incubateur-accelerateur-startup-studio-quelle-difference",
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-aide-t-il-vraiment-trouver-clients/",
-      "destination": "/article/un-incubateur-aide-t-il-vraiment-a-trouver-des-clients",
+      "source": "/articles/incubateur-accelerateur-startup-studio-difference/",
+      "destination": "/article/incubateur-accelerateur-startup-studio-quelle-difference",
       "permanent": true
     },
     {
@@ -43,12 +38,17 @@
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-choisir-quand-fondateur-technique/",
-      "destination": "/article/quel-incubateur-choisir-quand-on-est-fondateur-technique",
+      "source": "/articles/incubateur-aide-t-il-vraiment-trouver-clients/",
+      "destination": "/article/un-incubateur-aide-t-il-vraiment-a-trouver-des-clients",
       "permanent": true
     },
     {
       "source": "/articles/incubateur-choisir-quand-fondateur-technique",
+      "destination": "/article/quel-incubateur-choisir-quand-on-est-fondateur-technique",
+      "permanent": true
+    },
+    {
+      "source": "/articles/incubateur-choisir-quand-fondateur-technique/",
       "destination": "/article/quel-incubateur-choisir-quand-on-est-fondateur-technique",
       "permanent": true
     },
@@ -63,12 +63,12 @@
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-public-ecole-prive-lequel-choisir/",
+      "source": "/articles/incubateur-public-ecole-prive-lequel-choisir",
       "destination": "/article/incubateur-public-d-ecole-ou-prive-lequel-choisir",
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-public-ecole-prive-lequel-choisir",
+      "source": "/articles/incubateur-public-ecole-prive-lequel-choisir/",
       "destination": "/article/incubateur-public-d-ecole-ou-prive-lequel-choisir",
       "permanent": true
     },
@@ -123,18 +123,13 @@
       "permanent": true
     },
     {
-      "source": "/categories/automatisation/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/categories/automatisation",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/rss.xml/",
-      "destination": "/feed.xml",
+      "source": "/categories/automatisation/",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -143,12 +138,17 @@
       "permanent": true
     },
     {
-      "source": "/auteurs",
-      "destination": "/",
+      "source": "/rss.xml/",
+      "destination": "/feed.xml",
       "permanent": true
     },
     {
       "source": "/auteurs/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/auteurs",
       "destination": "/",
       "permanent": true
     },
@@ -213,12 +213,12 @@
       "permanent": true
     },
     {
-      "source": "/auteurs/yan-thesee",
+      "source": "/auteurs/yan-thesee/",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/auteurs/yan-thesee/",
+      "source": "/auteurs/yan-thesee",
       "destination": "/",
       "permanent": true
     },
@@ -243,12 +243,12 @@
       "permanent": true
     },
     {
-      "source": "/sitemap-0.xml/",
+      "source": "/sitemap-0.xml",
       "destination": "/sitemap.xml",
       "permanent": true
     },
     {
-      "source": "/sitemap-0.xml",
+      "source": "/sitemap-0.xml/",
       "destination": "/sitemap.xml",
       "permanent": true
     }
