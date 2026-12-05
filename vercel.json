@@ -23,22 +23,22 @@
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-accelerateur-startup-studio-difference",
-      "destination": "/article/incubateur-accelerateur-startup-studio-quelle-difference",
-      "permanent": true
-    },
-    {
       "source": "/articles/incubateur-accelerateur-startup-studio-difference/",
       "destination": "/article/incubateur-accelerateur-startup-studio-quelle-difference",
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-aide-t-il-vraiment-trouver-clients",
-      "destination": "/article/un-incubateur-aide-t-il-vraiment-a-trouver-des-clients",
+      "source": "/articles/incubateur-accelerateur-startup-studio-difference",
+      "destination": "/article/incubateur-accelerateur-startup-studio-quelle-difference",
       "permanent": true
     },
     {
       "source": "/articles/incubateur-aide-t-il-vraiment-trouver-clients/",
+      "destination": "/article/un-incubateur-aide-t-il-vraiment-a-trouver-des-clients",
+      "permanent": true
+    },
+    {
+      "source": "/articles/incubateur-aide-t-il-vraiment-trouver-clients",
       "destination": "/article/un-incubateur-aide-t-il-vraiment-a-trouver-des-clients",
       "permanent": true
     },
@@ -63,12 +63,12 @@
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-public-ecole-prive-lequel-choisir",
+      "source": "/articles/incubateur-public-ecole-prive-lequel-choisir/",
       "destination": "/article/incubateur-public-d-ecole-ou-prive-lequel-choisir",
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-public-ecole-prive-lequel-choisir/",
+      "source": "/articles/incubateur-public-ecole-prive-lequel-choisir",
       "destination": "/article/incubateur-public-d-ecole-ou-prive-lequel-choisir",
       "permanent": true
     },
@@ -83,12 +83,12 @@
       "permanent": true
     },
     {
-      "source": "/categories/incubateurs",
+      "source": "/categories/incubateurs/",
       "destination": "/categorie/incubateurs",
       "permanent": true
     },
     {
-      "source": "/categories/incubateurs/",
+      "source": "/categories/incubateurs",
       "destination": "/categorie/incubateurs",
       "permanent": true
     },
@@ -103,17 +103,12 @@
       "permanent": true
     },
     {
-      "source": "/categories/saas",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/categories/saas/",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/categories/outils/",
+      "source": "/categories/saas",
       "destination": "/",
       "permanent": true
     },
@@ -123,7 +118,7 @@
       "permanent": true
     },
     {
-      "source": "/categories/automatisation",
+      "source": "/categories/outils/",
       "destination": "/",
       "permanent": true
     },
@@ -133,12 +128,17 @@
       "permanent": true
     },
     {
-      "source": "/rss.xml",
-      "destination": "/feed.xml",
+      "source": "/categories/automatisation",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/rss.xml/",
+      "destination": "/feed.xml",
+      "permanent": true
+    },
+    {
+      "source": "/rss.xml",
       "destination": "/feed.xml",
       "permanent": true
     },
@@ -173,17 +173,12 @@
       "permanent": true
     },
     {
-      "source": "/auteurs/manon-dunand/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/auteurs/manon-dunand",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/auteurs/remi-riggaz/",
+      "source": "/auteurs/manon-dunand/",
       "destination": "/",
       "permanent": true
     },
@@ -193,7 +188,7 @@
       "permanent": true
     },
     {
-      "source": "/auteurs/solan-alaoui/",
+      "source": "/auteurs/remi-riggaz/",
       "destination": "/",
       "permanent": true
     },
@@ -203,7 +198,7 @@
       "permanent": true
     },
     {
-      "source": "/auteurs/theo-lulin/",
+      "source": "/auteurs/solan-alaoui/",
       "destination": "/",
       "permanent": true
     },
@@ -213,12 +208,17 @@
       "permanent": true
     },
     {
-      "source": "/auteurs/yan-thesee/",
+      "source": "/auteurs/theo-lulin/",
       "destination": "/",
       "permanent": true
     },
     {
       "source": "/auteurs/yan-thesee",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/auteurs/yan-thesee/",
       "destination": "/",
       "permanent": true
     },
@@ -243,12 +243,12 @@
       "permanent": true
     },
     {
-      "source": "/sitemap-0.xml",
+      "source": "/sitemap-0.xml/",
       "destination": "/sitemap.xml",
       "permanent": true
     },
     {
-      "source": "/sitemap-0.xml/",
+      "source": "/sitemap-0.xml",
       "destination": "/sitemap.xml",
       "permanent": true
     }
