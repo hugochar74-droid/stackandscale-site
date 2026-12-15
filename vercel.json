@@ -3,12 +3,12 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/articles/combien-coute-incubateur-france",
+      "source": "/articles/combien-coute-incubateur-france/",
       "destination": "/article/combien-coute-un-incubateur-en-france",
       "permanent": true
     },
     {
-      "source": "/articles/combien-coute-incubateur-france/",
+      "source": "/articles/combien-coute-incubateur-france",
       "destination": "/article/combien-coute-un-incubateur-en-france",
       "permanent": true
     },
@@ -33,22 +33,22 @@
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-aide-t-il-vraiment-trouver-clients/",
-      "destination": "/article/un-incubateur-aide-t-il-vraiment-a-trouver-des-clients",
-      "permanent": true
-    },
-    {
       "source": "/articles/incubateur-aide-t-il-vraiment-trouver-clients",
       "destination": "/article/un-incubateur-aide-t-il-vraiment-a-trouver-des-clients",
       "permanent": true
     },
     {
-      "source": "/articles/incubateur-choisir-quand-fondateur-technique",
-      "destination": "/article/quel-incubateur-choisir-quand-on-est-fondateur-technique",
+      "source": "/articles/incubateur-aide-t-il-vraiment-trouver-clients/",
+      "destination": "/article/un-incubateur-aide-t-il-vraiment-a-trouver-des-clients",
       "permanent": true
     },
     {
       "source": "/articles/incubateur-choisir-quand-fondateur-technique/",
+      "destination": "/article/quel-incubateur-choisir-quand-on-est-fondateur-technique",
+      "permanent": true
+    },
+    {
+      "source": "/articles/incubateur-choisir-quand-fondateur-technique",
       "destination": "/article/quel-incubateur-choisir-quand-on-est-fondateur-technique",
       "permanent": true
     },
@@ -113,22 +113,22 @@
       "permanent": true
     },
     {
-      "source": "/categories/outils/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/categories/outils",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/categories/automatisation",
+      "source": "/categories/outils/",
       "destination": "/",
       "permanent": true
     },
     {
       "source": "/categories/automatisation/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/categories/automatisation",
       "destination": "/",
       "permanent": true
     },
@@ -163,12 +163,12 @@
       "permanent": true
     },
     {
-      "source": "/auteurs/julia-bosio",
+      "source": "/auteurs/julia-bosio/",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/auteurs/julia-bosio/",
+      "source": "/auteurs/julia-bosio",
       "destination": "/",
       "permanent": true
     },
@@ -183,22 +183,22 @@
       "permanent": true
     },
     {
-      "source": "/auteurs/remi-riggaz/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/auteurs/remi-riggaz",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/auteurs/solan-alaoui",
+      "source": "/auteurs/remi-riggaz/",
       "destination": "/",
       "permanent": true
     },
     {
       "source": "/auteurs/solan-alaoui/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/auteurs/solan-alaoui",
       "destination": "/",
       "permanent": true
     },
@@ -223,22 +223,22 @@
       "permanent": true
     },
     {
-      "source": "/auteurs/yanis-bouram/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/auteurs/yanis-bouram",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/sitemap-index.xml/",
-      "destination": "/sitemap.xml",
+      "source": "/auteurs/yanis-bouram/",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/sitemap-index.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap-index.xml/",
       "destination": "/sitemap.xml",
       "permanent": true
     },
