@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Stack&amp;Scale</title><link>https://stackandscale.fr/</link>
-<description></description><language>fr</language><item><title>Comment trier un fichier de numéros avant une campagne d’appels ?</title><link>https://stackandscale.fr/article/comment-trier-un-fichier-de-numeros-avant-une-campagne-d-appels</link>
+<description></description><language>fr</language><item><title>Peut-on encore faire du démarchage téléphonique en B2B en 2026 ?</title><link>https://stackandscale.fr/article/peut-on-encore-faire-du-demarchage-telephonique-en-b2b-en-2026</link>
+<guid>https://stackandscale.fr/article/peut-on-encore-faire-du-demarchage-telephonique-en-b2b-en-2026</guid><pubDate>Mon, 28 Dec 2026 18:00:00 +0100</pubDate>
+<description>Depuis le 11 août 2026, appeler un consommateur exige son accord. Appeler une entreprise reste possible : conditions, zones grises, méthode et outils.</description></item><item><title>Comment trier un fichier de numéros avant une campagne d’appels ?</title><link>https://stackandscale.fr/article/comment-trier-un-fichier-de-numeros-avant-une-campagne-d-appels</link>
 <guid>https://stackandscale.fr/article/comment-trier-un-fichier-de-numeros-avant-une-campagne-d-appels</guid><pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
 <description>Normaliser, dédoublonner, qualifier et vérifier le droit d’appeler : la méthode pour trier un fichier de numéros avant une campagne d’appels B2B.</description></item><item><title>Comment l’IA peut-elle indiquer qui relancer chaque matin ?</title><link>https://stackandscale.fr/article/comment-l-ia-peut-elle-indiquer-qui-relancer-chaque-matin</link>
 <guid>https://stackandscale.fr/article/comment-l-ia-peut-elle-indiquer-qui-relancer-chaque-matin</guid><pubDate>Sun, 27 Dec 2026 18:00:00 +0100</pubDate>
@@ -58,6 +60,4 @@
 <guid>https://stackandscale.fr/article/que-faire-apres-un-refus-d-incubateur</guid><pubDate>Mon, 14 Dec 2026 18:00:00 +0100</pubDate>
 <description>Refusé par un incubateur ? Demandez un retour, identifiez le vrai motif, puis recandidatez, changez de structure ou avancez en cherchant vos premiers clients.</description></item><item><title>Comment chauffer un domaine avant une campagne d’emailing ?</title><link>https://stackandscale.fr/article/comment-chauffer-un-domaine-avant-une-campagne-d-emailing</link>
 <guid>https://stackandscale.fr/article/comment-chauffer-un-domaine-avant-une-campagne-d-emailing</guid><pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
-<description>Chauffer un domaine avant une campagne d’emailing : réglages SPF, DKIM, DMARC, calendrier de montée en volume, indicateurs à suivre et outils de warmup.</description></item><item><title>Comment lancer une campagne de cold mailing sans finir en spam ?</title><link>https://stackandscale.fr/article/comment-lancer-une-campagne-de-cold-mailing-sans-finir-en-spam</link>
-<guid>https://stackandscale.fr/article/comment-lancer-une-campagne-de-cold-mailing-sans-finir-en-spam</guid><pubDate>Sun, 13 Dec 2026 18:00:00 +0100</pubDate>
-<description>Domaine dédié, SPF, DKIM, DMARC, warmup, volumes, ciblage et règles CNIL : la méthode pour lancer une campagne de cold mailing B2B qui arrive en boîte.</description></item></channel></rss>
+<description>Chauffer un domaine avant une campagne d’emailing : réglages SPF, DKIM, DMARC, calendrier de montée en volume, indicateurs à suivre et outils de warmup.</description></item></channel></rss>
